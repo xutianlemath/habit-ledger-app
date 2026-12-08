@@ -1,6 +1,6 @@
-const BUILD_FILES = ["assets/index-A7wYMx0Z.css","assets/index-Cfy8nEn4.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
-const BUILD_VERSION = "96ee0715ee05a40a";
-const BUILD_SHELL_SHA256 = "c542d265b7e18d5ba3d8141820e58b4eb938bd6804ad9c2b6e7ac05c81b6052c";
+const BUILD_FILES = ["assets/index-BKhZdv6A.js","assets/index-Dav0kkGi.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const BUILD_VERSION = "d9aa8aebf567f3cf";
+const BUILD_SHELL_SHA256 = "13ecb4122b5ebc5ede9007730d0521823818d1e79142993c163c30225858484b";
 const scope = self.registration.scope;
 const cachePrefix = `habit-ledger:${scope}:`;
 const shell = new URL("index.html", scope).href;

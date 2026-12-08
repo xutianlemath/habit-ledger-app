@@ -1,5 +1,5 @@
-const BUILD_FILES = ["assets/index-0kGFhwqr.css","assets/index-raVPf3cU.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
-const BUILD_VERSION = "854c05e41efcf676";
+const BUILD_FILES = ["assets/index-A7wYMx0Z.css","assets/index-Cfy8nEn4.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const BUILD_VERSION = "c7f1d69da22834a8";
 const scope = self.registration.scope;
 const cachePrefix = `habit-ledger:${scope}:`;
 const shell = new URL("index.html", scope).href;
